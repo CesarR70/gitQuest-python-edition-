@@ -269,4 +269,4 @@ and the goal of teaching real Git habits through a realistic, gamified workflow.
 
 ## License
 
-MIT — do with it what you like. Probably.
+[Apache License 2.0](LICENSE) — do with it what you like. Probably.
